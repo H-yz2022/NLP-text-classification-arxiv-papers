@@ -1,0 +1,5 @@
+cache_nlp/
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.vercel/
