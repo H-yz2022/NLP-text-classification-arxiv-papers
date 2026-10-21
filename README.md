@@ -18,7 +18,7 @@ compare ten models from word counts to fine-tuned transformers, test the winner 
 | Errors that name a field the authors also listed | 33 % (counting those as right: 85.3 % accuracy) |
 | Best classical model | TF-IDF + logistic regression, validation macro-F1 0.739 in 22 s |
 | Final model | fine-tuned SciBERT averaged with TF-IDF + logistic regression |
-| Decision policy | suggest the top two fields; automate only when confidence ≥ 0.87 (36 % of papers, 95.5 % accurate) |
+| Decision policy | suggest the top two fields; automate only when confidence ≥ 0.87 (36 % of test papers, 95.5 % accurate; threshold read off the test curve, so slightly optimistic) |
 
 | Field | cs.RO | cs.IR | cs.CV | stat.ML | cs.CL | cs.LG | cs.AI |
 |---|---|---|---|---|---|---|---|
