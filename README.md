@@ -4,7 +4,7 @@ Which AI field is this paper? Given the title and abstract of a research paper, 
 seven AI-related fields. A complete NLP workflow on 13,985 real papers: collect and clean the data, explore it,
 compare ten models from word counts to fine-tuned transformers, test the winner once, and decide how it should be used.
 
-**Live report:** https://YOUR-PROJECT.vercel.app/nlp-arxiv.html *(published together with the vision project from
+**Live report:** https://dl-visual-classification.vercel.app/nlp-arxiv.html *(published together with the vision project from
 [DL-visual-classification-cat-vs-dog](https://github.com/H-yz2022/DL-visual-classification-cat-vs-dog), folder `docs/`)*
 **Notebook:** [`NLP_ArxivPaperClassification.ipynb`](NLP_ArxivPaperClassification.ipynb): all cells executed on a Colab T4 GPU, with written observations
 **Run it yourself:** [Open in Colab](https://colab.research.google.com/github/H-yz2022/NLP-text-classification-arxiv-papers/blob/main/NLP_ArxivPaperClassification.ipynb)
